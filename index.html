@@ -8,12 +8,12 @@
 <meta name="theme-color" content="#0047AB">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--alt:#F1F5F9;--card:#fff;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--brand:#0047AB;--brand2:#0A5AE0;--link:#0047AB;--sky:#38BDF8;--navy:#041226;--wa:#16A34A;--r:16px;--nav:76px;--e:cubic-bezier(.22,1,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#fff;--alt:#F1F5F9;--card:#fff;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--brand:#0047AB;--brand2:#0A5AE0;--link:#0047AB;--sky:#38BDF8;--navy:#041226;--wa:#16A34A;--r:16px;--nav:76px;--e:cubic-bezier(.22,1,.36,1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--alt:#0F1A2E;--card:#111C31;--ink:#E8EEF7;--muted:#A9B6C8;--line:#22314A;--link:#7DB4FF}}
 :root[data-theme="dark"]{--bg:#0B1220;--alt:#0F1A2E;--card:#111C31;--ink:#E8EEF7;--muted:#A9B6C8;--line:#22314A;--link:#7DB4FF}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:var(--nav);font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
-body{background:var(--bg);line-height:1.65;overflow-x:hidden}
+body{background:var(--bg);line-height:1.65;overflow-x:hidden;padding-bottom:env(safe-area-inset-bottom,0px)}
 h1,h2,h3,h4{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.025em;line-height:1.15}
 a{color:inherit;text-decoration:none}
 .wrap{width:min(1180px,92%);margin:0 auto}
@@ -32,7 +32,8 @@ section{padding:92px 0}
 .b4{background:var(--wa);color:#fff}.b4:hover{background:#15803D}
 /* header */
 header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(4,18,38,.4);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1);transition:background .3s,border-color .3s;color:#fff}
-header.s{background:color-mix(in srgb,var(--bg) 92%,transparent);border-color:var(--line);color:var(--ink)}
+header.s{background:rgba(255,255,255,.94);border-color:var(--line);color:var(--ink)}
+@supports (background:color-mix(in srgb,var(--bg) 92%,transparent)){header.s{background:color-mix(in srgb,var(--bg) 92%,transparent)}}
 .nav{height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:flex;align-items:center;gap:12px}
 .mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#0A66FF,#051F47);color:#fff;display:grid;place-items:center;font:800 1rem 'Plus Jakarta Sans',sans-serif}
@@ -128,7 +129,7 @@ footer a:hover{color:#fff}
 .lb{position:fixed;inset:0;background:rgba(4,18,38,.92);display:none;align-items:center;justify-content:center;padding:20px;z-index:100;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 .lb.open{display:flex}
 .lbx{position:relative;width:min(900px,100%);background:#0B192C;border-radius:18px;overflow:hidden;color:#E2E8F0;animation:rise .35s var(--e)}
-.lbx img{width:100%;max-height:70vh;object-fit:contain;background:#020617}
+.lbx img{display:block;width:100%;max-height:70vh;object-fit:contain;background:#020617}
 .lbb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;font-size:.9rem}
 .lbc{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(4,18,38,.8);color:#fff;font-size:1.4rem;cursor:pointer;z-index:1}
 @media (max-width:1024px){.gg{grid-template-columns:repeat(3,1fr)}}
@@ -188,7 +189,7 @@ header{animation:drop .8s var(--e) both}
 <div class="pill a1"><span class="dot"></span>Kalaeliya, Ja-Ela · Serving hospitality &amp; commercial sites</div>
 <h1 class="a2">Precision engineering for <span>zero-downtime operations</span></h1>
 <p class="lead a3">Trusted specialists in Annual Maintenance Contracts (AMC), HVAC servicing, cooling towers, cold rooms and wine display repairs across Colombo and Sri Lanka.</p>
-<div class="acts a4"><a class="btn b1" href="#contact" style="background:#0A66FF">Request a quote</a><a class="btn b3" href="#projects">View AMC projects</a><a class="btn b4" href="https://wa.me/94773695416?text=Hello%20Wasana%20Engineering,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener">WhatsApp 077 369 5416</a></div>
+<div class="acts a4"><a class="btn b1" href="#contact" style="background:#0A66FF">Request a quote</a><a class="btn b3" href="#projects">View AMC projects</a><a class="btn b4" href="https://wa.me/94773695416?text=Hello%20Wasana%20Engineering,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener noreferrer">WhatsApp 077 369 5416</a></div>
 <ul class="ticks a5"><li>HVAC &amp; cooling tower AMC</li><li>Cold room &amp; wine display repair</li><li>Fast on-site response</li></ul>
 </div>
 <aside class="glass a6" aria-label="Current contracts"><h3>Current AMC footprint</h3><div class="kpis">
@@ -217,12 +218,12 @@ header{animation:drop .8s var(--e) both}
 <section id="contact"><div class="wrap"><div class="head rv"><span class="tag">Contact us</span><h2>Start a maintenance or repair inquiry</h2><p>Reach us by phone, email or WhatsApp for fast site coordination and quotations.</p></div>
 <div class="ct rv"><div><h3 style="font-size:1.45rem;margin-bottom:6px">Wasana Engineering</h3><p style="color:var(--muted);font-size:.94rem">Direct contact: <strong>Nishantha Fernando</strong></p>
 <address class="info"><div><b>Phone &amp; WhatsApp</b><a href="tel:+94773695416">+94 77 369 5416</a></div><div><b>Email</b><a href="mailto:cfnfernando@gmail.com">cfnfernando@gmail.com</a></div><div><b>Address</b>No. 3/6 Wasana Place, Kalaeliya, Ja-Ela</div></address>
-<a class="btn b4" style="width:100%" href="https://wa.me/94773695416" target="_blank" rel="noopener">Chat on WhatsApp now</a></div>
+<a class="btn b4" style="width:100%" href="https://wa.me/94773695416" target="_blank" rel="noopener noreferrer">Chat on WhatsApp now</a></div>
 <form id="fm"><h3 style="font-size:1.25rem;margin-bottom:4px">Quick service request</h3><p style="font-size:.88rem;color:var(--muted);margin-bottom:18px">Your request opens in WhatsApp, ready to send.</p>
 <div class="row"><div class="f"><label for="n">Name / company *</label><input id="n" required placeholder="Your name or hotel"></div><div class="f"><label for="p">Phone / WhatsApp *</label><input id="p" required placeholder="07X XXX XXXX"></div></div>
 <div class="row"><div class="f"><label for="s">Service category</label><select id="s"><option>HVAC &amp; AMC preventive contract</option><option>Cooling tower servicing</option><option>Cold room &amp; wine display repair</option><option>General repair &amp; technical support</option></select></div><div class="f"><label for="a">Site location</label><input id="a" placeholder="e.g. Colombo / Ja-Ela"></div></div>
 <div class="f"><label for="m">Requirement details *</label><textarea id="m" required placeholder="Unit count, issue description or AMC needs..."></textarea></div>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn b1" type="submit" style="flex:1">Send via WhatsApp</button><button class="btn b2" type="button" id="cp">Copy summary</button></div><div class="st" id="st" role="status"></div></form></div></div></section>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn b1" type="submit" style="flex:1">Send via WhatsApp</button><button class="btn b2" type="button" id="cp">Copy summary</button></div><div class="st" id="st" role="status" aria-live="polite"></div></form></div></div></section>
 </main>
 <footer><div class="wrap"><div class="fg">
 <div><div style="display:flex;align-items:center;gap:10px;margin-bottom:14px"><div class="mark" style="width:36px;height:36px;font-size:.9rem">WE</div><strong style="color:#fff;font-size:1.1rem">Wasana Engineering</strong></div><p style="font-size:.88rem;color:#A9B8CB">Fast, reliable HVAC, AMC, cooling tower, cold room and wine display engineering services.</p></div>
@@ -231,7 +232,7 @@ header{animation:drop .8s var(--e) both}
 <div><h4>Contact</h4><ul><li>077 369 5416</li><li>cfnfernando@gmail.com</li><li>No. 3/6 Wasana Place, Kalaeliya, Ja-Ela</li></ul></div></div>
 <div class="fb"><span>© <span id="yr">2026</span> Wasana Engineering. All rights reserved.</span><span>Kalaeliya, Ja-Ela, Sri Lanka</span></div></div></footer>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="lbx"><button type="button" class="lbc" id="lbclose" aria-label="Close">&times;</button><img id="lbi" src="" alt=""><div class="lbb"><span id="lbcap"></span><span style="display:flex;gap:8px"><button type="button" class="btn b3" id="lbp" style="min-height:40px;padding:6px 14px">Prev</button><button type="button" class="btn b3" id="lbn" style="min-height:40px;padding:6px 14px">Next</button></span></div></div></div>
-<a class="fab" href="https://wa.me/94773695416" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6.2a5.8 5.8 0 0 0-5 8.7l-.6 2.1 2.2-.6A5.8 5.8 0 1 0 12 6.2zm3.4 8.2c-.1.4-.8.8-1.2.8-.3 0-.7.1-1.1-.1-.3-.1-.6-.2-1-.4-1.7-.8-2.9-2.5-3-2.6s-.7-.9-.7-1.8.4-1.3.6-1.4l.5-.2c.1 0 .2 0 .4.3l.5 1.3c0 .1.1.2 0 .3l-.2.3-.3.3c-.1.1-.2.2-.1.4s.4.7 1 1.2c.7.6 1.2.8 1.4.9s.3.1.4 0l.5-.7c.1-.2.2-.1.4-.1l1.2.6c.2.1.3.1.3.2s0 .4-.1.8z"/></svg></a>
+<a class="fab" href="https://wa.me/94773695416" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6.2a5.8 5.8 0 0 0-5 8.7l-.6 2.1 2.2-.6A5.8 5.8 0 1 0 12 6.2zm3.4 8.2c-.1.4-.8.8-1.2.8-.3 0-.7.1-1.1-.1-.3-.1-.6-.2-1-.4-1.7-.8-2.9-2.5-3-2.6s-.7-.9-.7-1.8.4-1.3.6-1.4l.5-.2c.1 0 .2 0 .4.3l.5 1.3c0 .1.1.2 0 .3l-.2.3-.3.3c-.1.1-.2.2-.1.4s.4.7 1 1.2c.7.6 1.2.8 1.4.9s.3.1.4 0l.5-.7c.1-.2.2-.1.4-.1l1.2.6c.2.1.3.1.3.2s0 .4-.1.8z"/></svg></a>
 <script>
 (function(){
 var sv=[["HVAC & AMC Contracts","Comprehensive preventive maintenance to keep commercial air handling and fan coil units operating efficiently.",["AHU, TFA & TEF servicing","Guest room FCU maintenance","Scheduled inspection reports"]],
@@ -242,33 +243,110 @@ var pj=[["ITC Ratnadipa Hotel Colombo","AMC since 2024","Full-scale hotel HVAC A
 ["Cinnamon Life Colombo","Hospitality repair","Cold room & wine display","Specialized repair, maintenance and rapid technical support for commercial cold rooms and wine display systems."]];
 document.getElementById("sv").innerHTML=sv.map(function(s,i){return '<article class="c rv" style="--d:'+i*.12+'s"><div><div class="n">0'+(i+1)+'</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p><ul>'+s[2].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></div><a class="btn b2" href="#contact">Inquire about this service</a></article>'}).join("");
 document.getElementById("pj").innerHTML=pj.map(function(p,i){return '<article class="c rv" style="--d:'+i*.12+'s"><div><div class="meta"><span>'+p[0]+'</span><span>'+p[1]+'</span></div><h3>'+p[2]+'</h3><p>'+p[3]+'</p></div><a class="btn b2" href="#contact">Discuss a similar contract</a></article>'}).join("");
+
 var hd=document.getElementById("hd"),mn=document.getElementById("menu"),bg=document.getElementById("bg"),ls=document.querySelectorAll(".l"),ss=document.querySelectorAll("section[id]");
 bg.onclick=function(){bg.setAttribute("aria-expanded",String(mn.classList.toggle("open")))};
 mn.querySelectorAll("a").forEach(function(a){a.onclick=function(){mn.classList.remove("open");bg.setAttribute("aria-expanded","false")}});
-function sc(){var y=scrollY,c="home";hd.classList.toggle("s",y>40);ss.forEach(function(s){if(y>=s.offsetTop-140)c=s.id});ls.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+c)})}
-addEventListener("scroll",sc,{passive:true});sc();
-function msg(){var v=function(i){return document.getElementById(i).value.trim()||"-"};return "Hello Wasana Engineering,\n\nService / AMC inquiry:\n- Name / Company: "+v("n")+"\n- Phone: "+v("p")+"\n- Service: "+v("s")+"\n- Location: "+v("a")+"\n- Details: "+v("m")}
-var st=document.getElementById("st");
-document.getElementById("fm").onsubmit=function(e){e.preventDefault();st.textContent="Opening WhatsApp...";window.open("https://wa.me/94773695416?text="+encodeURIComponent(msg()),"_blank","noopener")};
-document.getElementById("cp").onclick=function(){if(navigator.clipboard){navigator.clipboard.writeText(msg()).then(function(){st.textContent="Summary copied."},function(){st.textContent="Clipboard unavailable."})}else{st.textContent="Clipboard unavailable."}};
-document.getElementById("yr").textContent=new Date().getFullYear();
+
+var pb=document.getElementById("pb"),ticking=false;
+function sc(){
+  var y=window.scrollY||window.pageYOffset||0,c="home";
+  hd.classList.toggle("s",y>40);
+  ss.forEach(function(s){if(y>=s.offsetTop-140)c=s.id});
+  ls.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+c)});
+  var h=document.documentElement.scrollHeight-window.innerHeight;
+  pb.style.width=(h>0?Math.min(100,Math.max(0,y/h*100)):0)+"%";
+  ticking=false;
+}
+window.addEventListener("scroll",function(){if(!ticking){ticking=true;requestAnimationFrame(sc)}},{passive:true});
+sc();
+
+function msg(){
+  var v=function(i){return (document.getElementById(i).value||"").trim()||"-"};
+  return "Hello Wasana Engineering,\n\nService / AMC inquiry:\n- Name / Company: "+v("n")+"\n- Phone: "+v("p")+"\n- Service: "+v("s")+"\n- Location: "+v("a")+"\n- Details: "+v("m");
+}
+var st=document.getElementById("st"),fm=document.getElementById("fm");
+fm.onsubmit=function(e){
+  e.preventDefault();
+  if(!fm.reportValidity())return;
+  var url="https://wa.me/94773695416?text="+encodeURIComponent(msg());
+  st.innerHTML='Opening WhatsApp... <a href="'+url+'" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Open manually</a>';
+  var win=window.open(url,"_blank","noopener,noreferrer");
+  if(!win){st.textContent="Popup blocked — use the link above or WhatsApp button."}
+};
+document.getElementById("cp").onclick=function(){
+  var text=msg();
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(text).then(function(){st.textContent="Summary copied."},function(){fallbackCopy(text)});
+  }else{fallbackCopy(text)}
+};
+function fallbackCopy(text){
+  try{
+    var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+    document.body.appendChild(ta);ta.select();document.execCommand("copy");document.body.removeChild(ta);
+    st.textContent="Summary copied.";
+  }catch(_){st.textContent="Clipboard unavailable."}
+}
+document.getElementById("yr").textContent=String(new Date().getFullYear());
+
 var gi=[["wasana1.jpg","HVAC plant servicing, field inspection"],["wasana2.jpg","AHU maintenance & coil care"],["wasana3.jpg","Cooling tower servicing"],["wasana4.jpg","Guest room FCU maintenance"],["wasana5.jpg","Cold room system repair"],["wasana6.jpg","Wine display unit service"],["wasana7.jpg","Technical diagnostics & testing"],["wasana8.jpg","Facility maintenance support"]];
 var gl=document.getElementById("gl");
 gl.innerHTML=gi.map(function(g,i){return '<button type="button" class="gt rv" style="--d:'+(i%4)*.08+'s" data-i="'+i+'" aria-label="'+g[1]+'"><img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy"><span class="go">'+g[1]+'</span><span class="gf"><span>'+g[0]+'</span><small>'+g[1]+'</small></span></button>'}).join("");
-gl.querySelectorAll("img").forEach(function(m){m.addEventListener("error",function(){m.parentElement.classList.add("bad")})});
-var lb=document.getElementById("lb"),li=document.getElementById("lbi"),lc=document.getElementById("lbcap"),cur=0;
-function ol(i){cur=(i+gi.length)%gi.length;li.style.display="";li.src=gi[cur][0];li.alt=gi[cur][1];lc.textContent=(cur+1)+" / "+gi.length+" · "+gi[cur][1];lb.classList.add("open")}
-li.addEventListener("error",function(){li.style.display="none"});
+gl.querySelectorAll("img").forEach(function(m){
+  if(m.complete&&m.naturalWidth===0)m.parentElement.classList.add("bad");
+  m.addEventListener("error",function(){m.parentElement.classList.add("bad")});
+});
+
+var lb=document.getElementById("lb"),li=document.getElementById("lbi"),lc=document.getElementById("lbcap"),lbclose=document.getElementById("lbclose"),cur=0,lastFocus=null;
+function ol(i){
+  lastFocus=document.activeElement;
+  cur=(i+gi.length)%gi.length;
+  li.style.display="block";
+  li.src=gi[cur][0];
+  li.alt=gi[cur][1];
+  lc.textContent=(cur+1)+" / "+gi.length+" · "+gi[cur][1];
+  lb.classList.add("open");
+  lbclose.focus();
+}
+function cl(){
+  lb.classList.remove("open");
+  if(lastFocus&&typeof lastFocus.focus==="function")lastFocus.focus();
+}
+li.addEventListener("error",function(){li.style.display="none";lc.textContent=(cur+1)+" / "+gi.length+" · Image unavailable ("+gi[cur][0]+")"});
 gl.querySelectorAll(".gt").forEach(function(t){t.onclick=function(){ol(+t.dataset.i)}});
-document.getElementById("lbclose").onclick=function(){lb.classList.remove("open")};
-document.getElementById("lbp").onclick=function(){ol(cur-1)};document.getElementById("lbn").onclick=function(){ol(cur+1)};
-lb.onclick=function(e){if(e.target===lb)lb.classList.remove("open")};
-addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");if(e.key==="ArrowLeft")ol(cur-1);if(e.key==="ArrowRight")ol(cur+1)});
-var pb=document.getElementById("pb");
-addEventListener("scroll",function(){var h=document.documentElement.scrollHeight-innerHeight;pb.style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
-var rm=matchMedia("(prefers-reduced-motion:reduce)").matches,els=document.querySelectorAll(".rv");
-if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}else{els.forEach(function(el){el.classList.add("in")})}
-if(!rm){document.querySelectorAll("[data-to]").forEach(function(b){var to=+b.dataset.to,suf=b.dataset.suf||"",t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1);b.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)}b.textContent="0"+suf;setTimeout(function(){requestAnimationFrame(f)},900)})}
+lbclose.onclick=cl;
+document.getElementById("lbp").onclick=function(){ol(cur-1)};
+document.getElementById("lbn").onclick=function(){ol(cur+1)};
+lb.onclick=function(e){if(e.target===lb)cl()};
+window.addEventListener("keydown",function(e){
+  if(!lb.classList.contains("open"))return;
+  if(e.key==="Escape")cl();
+  if(e.key==="ArrowLeft")ol(cur-1);
+  if(e.key==="ArrowRight")ol(cur+1);
+});
+
+var rm=window.matchMedia("(prefers-reduced-motion:reduce)").matches,els=document.querySelectorAll(".rv");
+if(rm||!("IntersectionObserver" in window)){
+  els.forEach(function(el){el.classList.add("in")});
+}else{
+  var io=new IntersectionObserver(function(es){
+    es.forEach(function(e){
+      if(e.isIntersecting||e.boundingClientRect.top<window.innerHeight){
+        e.target.classList.add("in");
+        io.unobserve(e.target);
+      }
+    });
+  },{threshold:.08,rootMargin:"0px 0px -20px 0px"});
+  els.forEach(function(el){io.observe(el)});
+}
+if(!rm){
+  document.querySelectorAll("[data-to]").forEach(function(b){
+    var to=+b.dataset.to,suf=b.dataset.suf||"",t0=null;
+    function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1);b.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)}
+    b.textContent="0"+suf;
+    setTimeout(function(){requestAnimationFrame(f)},900);
+  });
+}
 })();
 </script>
 </body>
