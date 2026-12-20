@@ -1,153 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wasana Engineering | Service Temporarily Suspended</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@400;600;700&display=swap" rel="stylesheet">
-    <style>
-        /* =====================================================================
-           PAYMENT SUSPENSION OVERLAY STYLES
-           (Payment එක ලැබුණු පසු මෙම කොටස සහ පහත overlay div එක ඉවත් කරන්න)
-           ===================================================================== */
-        body.site-suspended {
-            overflow: hidden !important;
-            height: 100vh !important;
-        }
-
-        #paymentSuspendedOverlay {
-            position: fixed;
-            inset: 0;
-            z-index: 999999;
-            background: linear-gradient(135deg, #051124 0%, #0A1D3B 55%, #112C56 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 20px;
-            font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
-            color: #FFFFFF;
-        }
-
-        .suspend-card {
-            background: rgba(255, 255, 255, 0.06);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
-            border: 1px solid rgba(255, 255, 255, 0.16);
-            border-top: 4px solid #EF4444;
-            border-radius: 18px;
-            max-width: 540px;
-            width: 100%;
-            padding: 40px 32px;
-            text-align: center;
-            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.65);
-        }
-
-        .suspend-icon {
-            width: 68px;
-            height: 68px;
-            margin: 0 auto 22px;
-            border-radius: 50%;
-            background: rgba(239, 68, 68, 0.15);
-            border: 1px solid rgba(239, 68, 68, 0.4);
-            color: #F87171;
-            display: grid;
-            place-items: center;
-        }
-
-        .suspend-badge {
-            display: inline-block;
-            font-size: 0.75rem;
-            font-weight: 700;
-            letter-spacing: 0.08em;
-            text-transform: uppercase;
-            background: rgba(239, 68, 68, 0.2);
-            color: #FCA5A5;
-            padding: 5px 14px;
-            border-radius: 999px;
-            margin-bottom: 14px;
-        }
-
-        .suspend-title-si {
-            font-size: 1.5rem;
-            font-weight: 700;
-            line-height: 1.45;
-            color: #FFFFFF;
-            margin-bottom: 12px;
-        }
-
-        .suspend-desc-si {
-            font-size: 0.98rem;
-            color: #CBD5E1;
-            line-height: 1.7;
-            margin-bottom: 18px;
-        }
-
-        .suspend-divider {
-            height: 1px;
-            background: rgba(255, 255, 255, 0.12);
-            margin: 18px 0;
-        }
-
-        .suspend-en {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.86rem;
-            color: #94A3B8;
-            line-height: 1.55;
-            margin-bottom: 24px;
-        }
-
-        .suspend-footer {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.8rem;
-            color: #64748B;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Wasana Engineering | HVAC, AMC &amp; Facility Engineering, Ja-Ela</title>
+<meta name="description" content="Wasana Engineering: HVAC, Annual Maintenance Contracts (AMC), cooling tower, cold room and wine display engineering in Ja-Ela and Colombo, Sri Lanka.">
+<meta name="theme-color" content="#0047AB">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--alt:#F1F5F9;--card:#fff;--ink:#0F172A;--muted:#475569;--line:#E2E8F0;--brand:#0047AB;--brand2:#0A5AE0;--link:#0047AB;--sky:#38BDF8;--navy:#041226;--wa:#16A34A;--r:16px;--nav:76px;--e:cubic-bezier(.22,1,.36,1);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B1220;--alt:#0F1A2E;--card:#111C31;--ink:#E8EEF7;--muted:#A9B6C8;--line:#22314A;--link:#7DB4FF}}
+:root[data-theme="dark"]{--bg:#0B1220;--alt:#0F1A2E;--card:#111C31;--ink:#E8EEF7;--muted:#A9B6C8;--line:#22314A;--link:#7DB4FF}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:var(--nav);font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);-webkit-font-smoothing:antialiased}
+body{background:var(--bg);line-height:1.65;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.025em;line-height:1.15}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1180px,92%);margin:0 auto}
+section{padding:92px 0}
+.alt{background:var(--alt);border-block:1px solid var(--line)}
+.tag{display:inline-block;font-size:.76rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--link);margin-bottom:12px}
+.head{max-width:680px;margin-bottom:48px}
+.head h2{font-size:clamp(1.9rem,3.4vw,2.6rem);margin-bottom:12px}
+.head p{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:12px 22px;border-radius:10px;font-weight:600;font-size:.94rem;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--e),background .25s,color .25s;font-family:inherit}
+.btn:hover{transform:translateY(-2px)}
+.b1{background:var(--brand);color:#fff;position:relative;overflow:hidden}.b1:hover{background:var(--brand2)}
+.b1::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.35) 50%,transparent 70%);transform:translateX(-120%);animation:shine 3.6s ease-in-out 1.5s infinite}
+.b2{background:transparent;color:var(--link);border-color:var(--line)}.b2:hover{border-color:var(--link)}
+.b3{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.3)}.b3:hover{background:#fff;color:var(--navy)}
+.b4{background:var(--wa);color:#fff}.b4:hover{background:#15803D}
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top,0px);background:rgba(4,18,38,.4);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1);transition:background .3s,border-color .3s;color:#fff}
+header.s{background:color-mix(in srgb,var(--bg) 92%,transparent);border-color:var(--line);color:var(--ink)}
+.nav{height:var(--nav);display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.mark{width:40px;height:40px;border-radius:10px;background:linear-gradient(135deg,#0A66FF,#051F47);color:#fff;display:grid;place-items:center;font:800 1rem 'Plus Jakarta Sans',sans-serif}
+.brand b{display:block;font:700 1.05rem/1.1 'Plus Jakarta Sans',sans-serif}
+.brand small{display:block;font-size:.68rem;letter-spacing:.09em;text-transform:uppercase;opacity:.8}
+.menu{display:flex;align-items:center;gap:26px;list-style:none}
+.menu a.l{font-size:.92rem;font-weight:600;opacity:.88;padding:6px 0;border-bottom:2px solid transparent;transition:border-color .25s,opacity .25s}
+.menu a.l:hover,.menu a.l.on{opacity:1;border-color:var(--sky)}
+header.s .menu a.l:hover,header.s .menu a.l.on{border-color:var(--brand)}
+.burger{display:none;width:44px;height:44px;border-radius:10px;border:1px solid rgba(255,255,255,.3);background:transparent;color:inherit;cursor:pointer;align-items:center;justify-content:center}
+header.s .burger{border-color:var(--line)}
+/* hero */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;padding:calc(var(--nav) + 56px) 0 72px;background:radial-gradient(circle at 78% 30%,rgba(10,102,255,.35),transparent 55%),linear-gradient(135deg,#041226,#051F47 60%,#06306F);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:54px 54px}
+.fan{position:absolute;right:-150px;top:50%;width:780px;height:780px;transform:translateY(-50%);pointer-events:none}
+.spin{animation:spin 40s linear infinite;transform-origin:0 0}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hg{position:relative;display:grid;grid-template-columns:1.3fr .8fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:10px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);font-size:.82rem;font-weight:600;color:#E0F2FE;margin-bottom:22px}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--sky);animation:pl 2s infinite}
+.hero h1{font-size:clamp(2.3rem,4.8vw,3.8rem);font-weight:800;margin-bottom:20px}
+.hero h1 span{background:linear-gradient(90deg,#7DD3FC,#fff,#38BDF8,#7DD3FC);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+.lead{font-size:1.08rem;color:#E2E8F0;max-width:580px;margin-bottom:30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:32px}
+.ticks{display:flex;flex-wrap:wrap;gap:10px 24px;padding-top:22px;border-top:1px solid rgba(255,255,255,.16);font-size:.88rem;color:#CBD5E1;list-style:none}
+.ticks li::before{content:"✓ ";color:var(--sky);font-weight:700}
+.glass{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-radius:20px;padding:26px}
+.glass h3{font-size:1rem;padding-bottom:14px;margin-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kpi{background:rgba(4,18,38,.5);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:16px}
+.kpi b{display:block;font:800 1.7rem/1.1 'Plus Jakarta Sans',sans-serif;color:var(--sky);margin-bottom:6px}
+.kpi span{font-size:.8rem;color:#CBD5E1;line-height:1.35;display:block}
+/* trust */
+.trust{border-bottom:1px solid var(--line);padding:22px 0}
+.trust .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+.trust small{font-size:.76rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.trust span{display:inline-block;margin:2px 4px 2px 0;padding:8px 16px;border-radius:999px;background:var(--alt);border:1px solid var(--line);font-size:.86rem;font-weight:600}
+/* about */
+.ab{display:grid;grid-template-columns:.95fr 1.15fr;gap:52px;align-items:center}
+.card0{background:linear-gradient(155deg,#051F47,#0047AB);color:#fff;border-radius:24px;padding:34px}
+.card0 h3{font-size:1.45rem;margin-bottom:12px}
+.card0>p{color:#DBEAFE;font-size:.96rem;margin-bottom:22px}
+.card0 div p{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.14);padding:12px 14px;border-radius:10px;font-size:.88rem;margin-top:10px}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:26px}
+.vm div{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--brand);border-radius:14px;padding:22px}
+.vm h4{font-size:.82rem;text-transform:uppercase;letter-spacing:.09em;color:var(--link);margin-bottom:8px}
+.vm p{font-size:.92rem;color:var(--muted)}
+/* cards */
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:20px;transition:transform .3s var(--e),box-shadow .3s,border-color .3s}
+.c:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(4,18,38,.12);border-color:var(--brand)}
+.n{font:800 .9rem 'Plus Jakarta Sans',sans-serif;color:var(--link);margin-bottom:14px}
+.c h3{font-size:1.2rem;margin-bottom:10px}
+.c p{font-size:.94rem;color:var(--muted)}
+.c ul{list-style:none;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);display:grid;gap:8px;font-size:.87rem}
+.c li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--brand);margin-right:9px;vertical-align:middle}
+.meta{display:flex;justify-content:space-between;gap:10px;margin-bottom:12px;font-size:.8rem;font-weight:700}
+.meta span:first-child{color:var(--link)}
+.meta span:last-child{background:var(--alt);padding:3px 10px;border-radius:999px;color:var(--muted)}
+/* contact */
+.ct{display:grid;grid-template-columns:.95fr 1.15fr;gap:36px;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:40px}
+.info{display:grid;gap:12px;margin:20px 0 24px;font-style:normal}
+.info div{background:var(--alt);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:.92rem}
+.info b{display:block;font-size:.8rem;margin-bottom:2px}
+.info a{color:var(--link);font-weight:600}
+form{background:var(--alt);border:1px solid var(--line);border-radius:18px;padding:28px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.f{margin-bottom:14px}
+.f label{display:block;font-size:.83rem;font-weight:600;margin-bottom:6px}
+.f input,.f select,.f textarea{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:.93rem}
+.f input:focus,.f select:focus,.f textarea:focus{outline:2px solid var(--brand2);outline-offset:1px}
+.f textarea{min-height:104px;resize:vertical}
+.st{margin-top:10px;font-size:.86rem;font-weight:600;color:var(--link);min-height:20px}
+/* footer */
+footer{background:var(--navy);color:#CBD5E1;padding:56px 0 24px}
+.fg{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:32px;padding-bottom:36px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h4{color:#fff;font-size:.95rem;margin-bottom:14px}
+footer ul{list-style:none;display:grid;gap:8px;font-size:.88rem;color:#A9B8CB}
+footer a:hover{color:#fff}
+.fb{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:20px;font-size:.84rem;color:#94A3B8}
+.fab{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 12px 28px rgba(22,163,74,.45);z-index:40;transition:transform .25s var(--e)}
+.fab:hover{transform:scale(1.08)}
+/* gallery */
+.gg{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.gt{position:relative;display:block;width:100%;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);cursor:pointer;padding:0;font:inherit;color:inherit}
+.gt:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(4,18,38,.14);border-color:var(--brand)}
+.gt img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--e)}
+.gt:hover img{transform:scale(1.08)}
+.go{position:absolute;inset:0;display:flex;align-items:flex-end;padding:14px;text-align:left;font-size:.84rem;font-weight:600;color:#fff;background:linear-gradient(to top,rgba(4,18,38,.85),transparent 60%);opacity:0;transition:opacity .3s}
+.gt:hover .go,.gt:focus-visible .go{opacity:1}
+.gf{position:absolute;inset:0;display:none;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:14px;text-align:center;background:var(--alt);color:var(--muted);font-size:.8rem;font-weight:600}
+.gt.bad img,.gt.bad .go{display:none}.gt.bad .gf{display:flex}
+.lb{position:fixed;inset:0;background:rgba(4,18,38,.92);display:none;align-items:center;justify-content:center;padding:20px;z-index:100;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lb.open{display:flex}
+.lbx{position:relative;width:min(900px,100%);background:#0B192C;border-radius:18px;overflow:hidden;color:#E2E8F0;animation:rise .35s var(--e)}
+.lbx img{width:100%;max-height:70vh;object-fit:contain;background:#020617}
+.lbb{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 18px;font-size:.9rem}
+.lbc{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(4,18,38,.8);color:#fff;font-size:1.4rem;cursor:pointer;z-index:1}
+@media (max-width:1024px){.gg{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:720px){.gg{grid-template-columns:repeat(2,1fr)}.lbb{flex-direction:column;align-items:stretch}}
+/* animations */
+.pb{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--sky));z-index:60}
+header{animation:drop .8s var(--e) both}
+@keyframes drop{from{transform:translateY(-100%)}}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+@keyframes inr{from{opacity:0;transform:translateX(56px)}}
+.a1{animation:rise .9s var(--e) .15s both}.a2{animation:rise .9s var(--e) .3s both}.a3{animation:rise .9s var(--e) .45s both}.a4{animation:rise .9s var(--e) .6s both}.a5{animation:rise .9s var(--e) .75s both}.a6{animation:inr 1s var(--e) .5s both}
+@keyframes pl{0%{box-shadow:0 0 0 0 rgba(56,189,248,.75)}70%,100%{box-shadow:0 0 0 10px rgba(56,189,248,0)}}
+@keyframes sh{to{background-position:-300% 0}}
+@keyframes dash{to{stroke-dashoffset:-240}}
+@keyframes fl{50%{transform:translateY(-7px)}}
+@keyframes dr{to{transform:translate(70px,-50px) scale(1.15)}}
+@keyframes shine{to{transform:translateX(120%)}}
+.rg circle:nth-child(1){stroke-dasharray:3 9;animation:dash 24s linear infinite}
+.rg circle:nth-child(2){stroke-dasharray:14 10;animation:dash 30s linear infinite reverse}
+.orb{position:absolute;width:420px;height:420px;border-radius:50%;background:radial-gradient(circle,rgba(56,189,248,.28),transparent 70%);filter:blur(30px);pointer-events:none;animation:dr 14s ease-in-out infinite alternate}
+.o1{left:-120px;top:8%}.o2{right:15%;bottom:-170px;animation-delay:-6s;background:radial-gradient(circle,rgba(10,102,255,.38),transparent 70%)}
+.kpi{animation:fl 5s ease-in-out infinite}.kpi:nth-child(2){animation-delay:-1.3s}.kpi:nth-child(3){animation-delay:-2.6s}.kpi:nth-child(4){animation-delay:-3.9s}
+.c{position:relative;overflow:hidden}
+.c::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:linear-gradient(90deg,var(--brand),var(--sky));transform:scaleX(0);transform-origin:left;transition:transform .45s var(--e)}
+.c:hover::before{transform:scaleX(1)}
+.n{transition:transform .35s var(--e)}.c:hover .n{transform:translateX(8px)}
+.js .rv{opacity:0;translate:var(--tx,0) var(--ty,34px);transition:opacity .85s var(--e) var(--d,0s),translate .85s var(--e) var(--d,0s),transform .3s var(--e),box-shadow .3s,border-color .3s}
+.js .rl{--tx:-44px;--ty:0}.js .rr{--tx:44px;--ty:0}
+.js .rv.in{opacity:1;translate:0 0}
+.js .head .tag::after{content:"";display:inline-block;width:0;height:2px;background:var(--sky);vertical-align:middle;margin-left:10px;transition:width .9s var(--e) .35s}
+.js .head.in .tag::after{width:44px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}.js .rv{opacity:1;translate:none;transition:none}.js .head .tag::after{width:44px;transition:none}}
+@media (max-width:1024px){.hg,.ab,.ct{grid-template-columns:1fr}.g3{grid-template-columns:1fr 1fr}.fg{grid-template-columns:1fr 1fr}.fan{opacity:.5}}
+@media (max-width:720px){
+.menu{position:fixed;top:calc(var(--nav) + env(safe-area-inset-top,0px));left:0;right:0;background:var(--bg);color:var(--ink);flex-direction:column;align-items:stretch;padding:18px 6%;gap:10px;border-bottom:1px solid var(--line);display:none}
+.menu.open{display:flex}.burger{display:flex}
+.g3,.vm,.row,.fg{grid-template-columns:1fr}.ct{padding:22px 16px}section{padding:68px 0}.hero{min-height:auto}.fan{width:520px;height:520px;right:-200px}}
+@media (prefers-reduced-motion:reduce){.spin{animation:none}html{scroll-behavior:auto}.btn,.c,.fab{transition:none}}
+</style>
+<script>document.documentElement.classList.add("js")</script>
 </head>
-<body class="site-suspended">
+<body>
+<div class="pb" id="pb"></div>
+<header id="hd"><div class="wrap nav">
+<a href="#home" class="brand" aria-label="Wasana Engineering home"><div class="mark">WE</div><div><b>Wasana Engineering</b><small>HVAC · AMC · Facility Solutions</small></div></a>
+<nav aria-label="Main"><ul class="menu" id="menu">
+<li><a class="l on" href="#home">Home</a></li><li><a class="l" href="#about">About</a></li><li><a class="l" href="#services">Services</a></li><li><a class="l" href="#projects">Projects</a></li><li><a class="l" href="#gallery">Gallery</a></li>
+<li><a class="btn b1" href="#contact" style="min-height:40px;padding:8px 18px;color:#fff">Get a Quote</a></li></ul></nav>
+<button class="burger" id="bg" aria-label="Toggle menu" aria-expanded="false"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+</div></header>
+<main>
+<section class="hero" id="home">
+<svg class="fan" viewBox="-100 -100 200 200" aria-hidden="true"><g class="rg" fill="none" stroke="#38BDF8" stroke-opacity=".3"><circle r="96"/><circle r="72"/><circle r="14"/></g><g class="spin" fill="#38BDF8" fill-opacity=".13">
+<path d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/><path transform="rotate(60)" d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/><path transform="rotate(120)" d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/><path transform="rotate(180)" d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/><path transform="rotate(240)" d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/><path transform="rotate(300)" d="M0-14C18-40 30-70 8-92-14-70-14-40 0-14Z"/></g></svg>
+<i class="orb o1"></i><i class="orb o2"></i>
+<div class="wrap hg"><div>
+<div class="pill a1"><span class="dot"></span>Kalaeliya, Ja-Ela · Serving hospitality &amp; commercial sites</div>
+<h1 class="a2">Precision engineering for <span>zero-downtime operations</span></h1>
+<p class="lead a3">Trusted specialists in Annual Maintenance Contracts (AMC), HVAC servicing, cooling towers, cold rooms and wine display repairs across Colombo and Sri Lanka.</p>
+<div class="acts a4"><a class="btn b1" href="#contact" style="background:#0A66FF">Request a quote</a><a class="btn b3" href="#projects">View AMC projects</a><a class="btn b4" href="https://wa.me/94773695416?text=Hello%20Wasana%20Engineering,%20I%20would%20like%20to%20inquire%20about%20your%20services." target="_blank" rel="noopener">WhatsApp 077 369 5416</a></div>
+<ul class="ticks a5"><li>HVAC &amp; cooling tower AMC</li><li>Cold room &amp; wine display repair</li><li>Fast on-site response</li></ul>
+</div>
+<aside class="glass a6" aria-label="Current contracts"><h3>Current AMC footprint</h3><div class="kpis">
+<div class="kpi"><b data-to="230">230</b><span>AHU, TFA &amp; TEF units, ITC Ratnadipa</span></div>
+<div class="kpi"><b data-to="498">498</b><span>Guest room FCU units, AMC since 2024</span></div>
+<div class="kpi"><b data-to="30" data-suf="+">30+</b><span>AHU &amp; cooling tower units, ITC Residence</span></div>
+<div class="kpi"><b>Mon–Sat</b><span>Service hours, 8 AM – 6 PM</span></div>
+</div></aside></div>
+</section>
+<div class="trust"><div class="wrap rv"><small>Trusted by leading hospitality sites</small><div><span>ITC Ratnadipa Colombo</span><span>ITC Residence Colombo</span><span>Cinnamon Life Colombo</span></div></div></div>
 
-    <!-- =====================================================================
-         TEMPORARY SUSPENSION NOTICE OVERLAY
-         ===================================================================== -->
-    <div id="paymentSuspendedOverlay" role="alertdialog" aria-modal="true" aria-labelledby="suspendHeading">
-        <div class="suspend-card">
-            <div class="suspend-icon" aria-hidden="true">
-                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <circle cx="12" cy="12" r="10"></circle>
-                    <line x1="12" y1="8" x2="12" y2="12"></line>
-                    <line x1="12" y1="16" x2="12.01" y2="16"></line>
-                </svg>
-            </div>
-            <span class="suspend-badge">Account Suspended • ගිණුම අත්හිටුවා ඇත</span>
-            <h1 id="suspendHeading" class="suspend-title-si">
-                ගෙවීම් සිදු කර නොමැති බැවින් මෙම වෙබ් අඩවිය තාවකාලිකව විසන්ධි කර ඇත.
-            </h1>
-            <p class="suspend-desc-si">
-                කරුණාකර වෙබ් අඩවි සේවාව නැවත සක්‍රීය කර ගැනීම සඳහා නියමිත ගෙවීම් කටයුතු සම්පූර්ණ කර සංවර්ධකයා (Developer) සම්බන්ධ කර ගන්න.
-            </p>
-            <div class="suspend-divider"></div>
-            <p class="suspend-en">
-                <strong>Service Temporarily Suspended:</strong> This website has been temporarily disconnected due to an overdue payment. Please settle the outstanding balance to restore access.
-            </p>
-            <div class="suspend-footer">
-                Wasana Engineering • Web Hosting &amp; Development Notice
-            </div>
-        </div>
-    </div>
+<section id="about"><div class="wrap ab">
+<div class="card0 rv rl"><h3>Dedicated to peak facility performance</h3>
+<p>Based in Kalaeliya, Ja-Ela, Wasana Engineering partners with hotels, residences and commercial facilities to keep critical mechanical and cooling systems running smoothly.</p>
+<div><p>📍 No. 3/6 Wasana Place, Kalaeliya, Ja-Ela</p><p>🕗 Mon–Sat: 8:00 AM – 6:00 PM (emergency support)</p><p>👤 Lead contact: Nishantha Fernando</p></div></div>
+<div class="rv rr"><span class="tag">Who we are</span><h2 style="font-size:clamp(1.85rem,3vw,2.5rem);margin-bottom:14px">Customer-first engineering &amp; maintenance</h2>
+<p style="color:var(--muted)">We are a trusted engineering service provider specializing in repair, maintenance and technical support. With a customer-first approach, we deliver fast, reliable and cost-effective solutions so your operations continue without interruption.</p>
+<div class="vm rv" style="--d:.25s"><div><h4>Our vision</h4><p>To be the most trusted engineering partner, ensuring every machine and facility operates at peak performance.</p></div><div><h4>Our mission</h4><p>To provide fast, reliable, high-quality repair, maintenance and service solutions that minimize downtime and maximize value for our customers.</p></div></div></div>
+</div></section>
 
-    <!-- =====================================================================
-         ORIGINAL WEBSITE CODE (Hidden behind overlay until payment is cleared)
-         ===================================================================== -->
-    <div id="originalSiteWrapper" aria-hidden="true" style="display:none;">
-        <!-- ඔබේ මුල් code එකේ body ඇතුළත තිබූ සියලුම කොටස් මෙතැන ආරක්ෂිතව තබා ඇත -->
-    </div>
+<section id="services" class="alt"><div class="wrap"><div class="head rv"><span class="tag">Core capabilities</span><h2>Engineering services</h2><p>Structured maintenance, troubleshooting and repair for hospitality and commercial buildings.</p></div><div class="g3" id="sv"></div></div></section>
+<section id="projects"><div class="wrap"><div class="head rv"><span class="tag">Track record</span><h2>Active AMC &amp; featured projects</h2><p>Proven hospitality and residential contracts.</p></div><div class="g3" id="pj"></div></div></section>
 
-    <script>
-        // Right-click සහ Inspect මගින් overlay එක ඉවත් කිරීම අපහසු කිරීමට
-        document.addEventListener('contextmenu', function (e) {
-            e.preventDefault();
-        });
-    </script>
+<section id="gallery" class="alt"><div class="wrap"><div class="head rv"><span class="tag">Field work</span><h2>Project &amp; equipment gallery</h2><p>Click any photo to view it full size.</p></div><div class="gg" id="gl"></div></div></section>
+
+<section id="contact"><div class="wrap"><div class="head rv"><span class="tag">Contact us</span><h2>Start a maintenance or repair inquiry</h2><p>Reach us by phone, email or WhatsApp for fast site coordination and quotations.</p></div>
+<div class="ct rv"><div><h3 style="font-size:1.45rem;margin-bottom:6px">Wasana Engineering</h3><p style="color:var(--muted);font-size:.94rem">Direct contact: <strong>Nishantha Fernando</strong></p>
+<address class="info"><div><b>Phone &amp; WhatsApp</b><a href="tel:+94773695416">+94 77 369 5416</a></div><div><b>Email</b><a href="mailto:cfnfernando@gmail.com">cfnfernando@gmail.com</a></div><div><b>Address</b>No. 3/6 Wasana Place, Kalaeliya, Ja-Ela</div></address>
+<a class="btn b4" style="width:100%" href="https://wa.me/94773695416" target="_blank" rel="noopener">Chat on WhatsApp now</a></div>
+<form id="fm"><h3 style="font-size:1.25rem;margin-bottom:4px">Quick service request</h3><p style="font-size:.88rem;color:var(--muted);margin-bottom:18px">Your request opens in WhatsApp, ready to send.</p>
+<div class="row"><div class="f"><label for="n">Name / company *</label><input id="n" required placeholder="Your name or hotel"></div><div class="f"><label for="p">Phone / WhatsApp *</label><input id="p" required placeholder="07X XXX XXXX"></div></div>
+<div class="row"><div class="f"><label for="s">Service category</label><select id="s"><option>HVAC &amp; AMC preventive contract</option><option>Cooling tower servicing</option><option>Cold room &amp; wine display repair</option><option>General repair &amp; technical support</option></select></div><div class="f"><label for="a">Site location</label><input id="a" placeholder="e.g. Colombo / Ja-Ela"></div></div>
+<div class="f"><label for="m">Requirement details *</label><textarea id="m" required placeholder="Unit count, issue description or AMC needs..."></textarea></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button class="btn b1" type="submit" style="flex:1">Send via WhatsApp</button><button class="btn b2" type="button" id="cp">Copy summary</button></div><div class="st" id="st" role="status"></div></form></div></div></section>
+</main>
+<footer><div class="wrap"><div class="fg">
+<div><div style="display:flex;align-items:center;gap:10px;margin-bottom:14px"><div class="mark" style="width:36px;height:36px;font-size:.9rem">WE</div><strong style="color:#fff;font-size:1.1rem">Wasana Engineering</strong></div><p style="font-size:.88rem;color:#A9B8CB">Fast, reliable HVAC, AMC, cooling tower, cold room and wine display engineering services.</p></div>
+<div><h4>Navigation</h4><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#projects">Projects</a></li><li><a href="#gallery">Gallery</a></li></ul></div>
+<div><h4>Key sites</h4><ul><li>ITC Ratnadipa Colombo</li><li>ITC Residence Colombo</li><li>Cinnamon Life Colombo</li></ul></div>
+<div><h4>Contact</h4><ul><li>077 369 5416</li><li>cfnfernando@gmail.com</li><li>No. 3/6 Wasana Place, Kalaeliya, Ja-Ela</li></ul></div></div>
+<div class="fb"><span>© <span id="yr">2026</span> Wasana Engineering. All rights reserved.</span><span>Kalaeliya, Ja-Ela, Sri Lanka</span></div></div></footer>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo preview"><div class="lbx"><button type="button" class="lbc" id="lbclose" aria-label="Close">&times;</button><img id="lbi" src="" alt=""><div class="lbb"><span id="lbcap"></span><span style="display:flex;gap:8px"><button type="button" class="btn b3" id="lbp" style="min-height:40px;padding:6px 14px">Prev</button><button type="button" class="btn b3" id="lbn" style="min-height:40px;padding:6px 14px">Next</button></span></div></div></div>
+<a class="fab" href="https://wa.me/94773695416" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 6.2a5.8 5.8 0 0 0-5 8.7l-.6 2.1 2.2-.6A5.8 5.8 0 1 0 12 6.2zm3.4 8.2c-.1.4-.8.8-1.2.8-.3 0-.7.1-1.1-.1-.3-.1-.6-.2-1-.4-1.7-.8-2.9-2.5-3-2.6s-.7-.9-.7-1.8.4-1.3.6-1.4l.5-.2c.1 0 .2 0 .4.3l.5 1.3c0 .1.1.2 0 .3l-.2.3-.3.3c-.1.1-.2.2-.1.4s.4.7 1 1.2c.7.6 1.2.8 1.4.9s.3.1.4 0l.5-.7c.1-.2.2-.1.4-.1l1.2.6c.2.1.3.1.3.2s0 .4-.1.8z"/></svg></a>
+<script>
+(function(){
+var sv=[["HVAC & AMC Contracts","Comprehensive preventive maintenance to keep commercial air handling and fan coil units operating efficiently.",["AHU, TFA & TEF servicing","Guest room FCU maintenance","Scheduled inspection reports"]],
+["Cooling Tower Services","Thermal efficiency maintenance, mechanical servicing and water-circuit upkeep for continuous plant cooling.",["Cleaning & inspection","Fan, belt & bearing service","Performance optimization"]],
+["Cold Room & Wine Display","Precision diagnostics and rapid repair for commercial cold storage and hospitality wine display systems.",["Cold room troubleshooting & repair","Wine display unit servicing","Temperature stability checks"]]];
+var pj=[["ITC Ratnadipa Hotel Colombo","AMC since 2024","Full-scale hotel HVAC AMC","Ongoing Annual Maintenance Contract covering 230 AHU, TFA & TEF units and 498 guest room FCU units."],
+["ITC Residence Colombo","AMC since 2025","Residence AHU & cooling tower","Scheduled preventive servicing across 30+ AHU units and cooling tower infrastructure."],
+["Cinnamon Life Colombo","Hospitality repair","Cold room & wine display","Specialized repair, maintenance and rapid technical support for commercial cold rooms and wine display systems."]];
+document.getElementById("sv").innerHTML=sv.map(function(s,i){return '<article class="c rv" style="--d:'+i*.12+'s"><div><div class="n">0'+(i+1)+'</div><h3>'+s[0]+'</h3><p>'+s[1]+'</p><ul>'+s[2].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></div><a class="btn b2" href="#contact">Inquire about this service</a></article>'}).join("");
+document.getElementById("pj").innerHTML=pj.map(function(p,i){return '<article class="c rv" style="--d:'+i*.12+'s"><div><div class="meta"><span>'+p[0]+'</span><span>'+p[1]+'</span></div><h3>'+p[2]+'</h3><p>'+p[3]+'</p></div><a class="btn b2" href="#contact">Discuss a similar contract</a></article>'}).join("");
+var hd=document.getElementById("hd"),mn=document.getElementById("menu"),bg=document.getElementById("bg"),ls=document.querySelectorAll(".l"),ss=document.querySelectorAll("section[id]");
+bg.onclick=function(){bg.setAttribute("aria-expanded",String(mn.classList.toggle("open")))};
+mn.querySelectorAll("a").forEach(function(a){a.onclick=function(){mn.classList.remove("open");bg.setAttribute("aria-expanded","false")}});
+function sc(){var y=scrollY,c="home";hd.classList.toggle("s",y>40);ss.forEach(function(s){if(y>=s.offsetTop-140)c=s.id});ls.forEach(function(l){l.classList.toggle("on",l.getAttribute("href")==="#"+c)})}
+addEventListener("scroll",sc,{passive:true});sc();
+function msg(){var v=function(i){return document.getElementById(i).value.trim()||"-"};return "Hello Wasana Engineering,\n\nService / AMC inquiry:\n- Name / Company: "+v("n")+"\n- Phone: "+v("p")+"\n- Service: "+v("s")+"\n- Location: "+v("a")+"\n- Details: "+v("m")}
+var st=document.getElementById("st");
+document.getElementById("fm").onsubmit=function(e){e.preventDefault();st.textContent="Opening WhatsApp...";window.open("https://wa.me/94773695416?text="+encodeURIComponent(msg()),"_blank","noopener")};
+document.getElementById("cp").onclick=function(){if(navigator.clipboard){navigator.clipboard.writeText(msg()).then(function(){st.textContent="Summary copied."},function(){st.textContent="Clipboard unavailable."})}else{st.textContent="Clipboard unavailable."}};
+document.getElementById("yr").textContent=new Date().getFullYear();
+var gi=[["wasana1.jpg","HVAC plant servicing, field inspection"],["wasana2.jpg","AHU maintenance & coil care"],["wasana3.jpg","Cooling tower servicing"],["wasana4.jpg","Guest room FCU maintenance"],["wasana5.jpg","Cold room system repair"],["wasana6.jpg","Wine display unit service"],["wasana7.jpg","Technical diagnostics & testing"],["wasana8.jpg","Facility maintenance support"]];
+var gl=document.getElementById("gl");
+gl.innerHTML=gi.map(function(g,i){return '<button type="button" class="gt rv" style="--d:'+(i%4)*.08+'s" data-i="'+i+'" aria-label="'+g[1]+'"><img src="'+g[0]+'" alt="'+g[1]+'" loading="lazy"><span class="go">'+g[1]+'</span><span class="gf"><span>'+g[0]+'</span><small>'+g[1]+'</small></span></button>'}).join("");
+gl.querySelectorAll("img").forEach(function(m){m.addEventListener("error",function(){m.parentElement.classList.add("bad")})});
+var lb=document.getElementById("lb"),li=document.getElementById("lbi"),lc=document.getElementById("lbcap"),cur=0;
+function ol(i){cur=(i+gi.length)%gi.length;li.style.display="";li.src=gi[cur][0];li.alt=gi[cur][1];lc.textContent=(cur+1)+" / "+gi.length+" · "+gi[cur][1];lb.classList.add("open")}
+li.addEventListener("error",function(){li.style.display="none"});
+gl.querySelectorAll(".gt").forEach(function(t){t.onclick=function(){ol(+t.dataset.i)}});
+document.getElementById("lbclose").onclick=function(){lb.classList.remove("open")};
+document.getElementById("lbp").onclick=function(){ol(cur-1)};document.getElementById("lbn").onclick=function(){ol(cur+1)};
+lb.onclick=function(e){if(e.target===lb)lb.classList.remove("open")};
+addEventListener("keydown",function(e){if(!lb.classList.contains("open"))return;if(e.key==="Escape")lb.classList.remove("open");if(e.key==="ArrowLeft")ol(cur-1);if(e.key==="ArrowRight")ol(cur+1)});
+var pb=document.getElementById("pb");
+addEventListener("scroll",function(){var h=document.documentElement.scrollHeight-innerHeight;pb.style.width=(h>0?scrollY/h*100:0)+"%"},{passive:true});
+var rm=matchMedia("(prefers-reduced-motion:reduce)").matches,els=document.querySelectorAll(".rv");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(el){io.observe(el)})}else{els.forEach(function(el){el.classList.add("in")})}
+if(!rm){document.querySelectorAll("[data-to]").forEach(function(b){var to=+b.dataset.to,suf=b.dataset.suf||"",t0=null;function f(t){if(!t0)t0=t;var p=Math.min((t-t0)/1600,1);b.textContent=Math.round(to*(1-Math.pow(1-p,3)))+suf;if(p<1)requestAnimationFrame(f)}b.textContent="0"+suf;setTimeout(function(){requestAnimationFrame(f)},900)})}
+})();
+</script>
 </body>
 </html>
